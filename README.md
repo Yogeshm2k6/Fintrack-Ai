@@ -134,3 +134,4 @@ FinTrack AI is built with modern smartphone displays in mind. Our layout uses ad
 
 ## 📄 License
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+# Fintrack-Ai
