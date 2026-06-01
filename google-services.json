@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "953135365778",
+    "project_id": "fin-track-44e3b",
+    "storage_bucket": "fin-track-44e3b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953135365778:android:50209fd5d7e84771a2f04b",
+        "android_client_info": {
+          "package_name": "com.yovs.fintrackai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "953135365778-v5g7295m9g7neptm7aa6cc8bliinkv1h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHigCQEG5iojZN0FWkfL4MPqnQPVSuc-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "953135365778-v5g7295m9g7neptm7aa6cc8bliinkv1h.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

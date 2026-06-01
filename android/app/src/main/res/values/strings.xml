@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Fintrack ai</string>
+    <string name="title_activity_main">Fintrack ai</string>
+    <string name="package_name">com.example.reactexample</string>
+    <string name="custom_url_scheme">com.example.reactexample</string>
+</resources>

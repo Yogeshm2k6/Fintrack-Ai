@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Space Grotesk", sans-serif;
+
+  --color-primary: var(--primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary: var(--on-primary);
+  --color-on-primary-container: var(--on-primary-container);
+  
+  --color-secondary: var(--secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary: var(--on-secondary);
+  --color-on-secondary-container: var(--on-secondary-container);
+  
+  --color-tertiary: var(--tertiary);
+  --color-tertiary-container: var(--tertiary-container);
+  --color-on-tertiary: var(--on-tertiary);
+  --color-on-tertiary-container: var(--on-tertiary-container);
+  
+  --color-surface: var(--surface);
+  --color-surface-dim: var(--surface-dim);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-surface-container-highest: var(--surface-container-highest);
+  
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+}
+
+@layer base {
+  :root {
+    --primary: #001a48;
+    --primary-container: #002d72;
+    --on-primary: #ffffff;
+    --on-primary-container: #dae2ff;
+    
+    --secondary: #006e2a;
+    --secondary-container: #5cfd80;
+    --on-secondary: #ffffff;
+    --on-secondary-container: #002108;
+    
+    --tertiary: #420003;
+    --tertiary-container: #6a0008;
+    --on-tertiary: #ffffff;
+    --on-tertiary-container: #ffdad6;
+    
+    --surface: #f8f9fa;
+    --surface-dim: #d9dadb;
+    --surface-container-lowest: #ffffff;
+    --surface-container-low: #f3f4f5;
+    --surface-container: #edeeef;
+    --surface-container-high: #e7e8e9;
+    --surface-container-highest: #e1e3e4;
+    
+    --on-surface: #191c1d;
+    --on-surface-variant: #444651;
+    --outline: #747782;
+    --outline-variant: #c4c6d2;
+  }
+
+  .dark {
+    --primary: #b0c6ff;
+    --primary-container: #558dff;
+    --on-primary: #002d6e;
+    --on-primary-container: #001945;
+    
+    --secondary: #62dda2;
+    --secondary-container: #19a56f;
+    --on-secondary: #003823;
+    --on-secondary-container: #002112;
+    
+    --tertiary: #ffb3af;
+    --tertiary-container: #f85b5b;
+    --on-tertiary: #68000e;
+    --on-tertiary-container: #410005;
+    
+    --surface: #0f131e;
+    --surface-dim: #0f131e;
+    --surface-container-lowest: #0a0e19;
+    --surface-container-low: #171b27;
+    --surface-container: #1b1f2b;
+    --surface-container-high: #262a36;
+    --surface-container-highest: #313441;
+    
+    --on-surface: #dfe2f2;
+    --on-surface-variant: #c2c6d6;
+    --outline: #8c90a0;
+    --outline-variant: #424654;
+  }
+}
+
+body {
+  @apply bg-surface text-on-surface font-body antialiased;
+}
+
+.editorial-shadow {
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.4);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ─── Notch & Dynamic Island Safe Area Support ─── */
+header {
+  padding-top: env(safe-area-inset-top) !important;
+}
+
+nav {
+  padding-bottom: env(safe-area-inset-bottom) !important;
+  background-color: transparent !important;
+}
+
+/* Prevent text/callout selection to look like a native iOS/Android app */
+body {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  overscroll-behavior: none;
+}
+
+/* Re-enable selection for inputs and textareas so typing works perfectly */
+input, textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}

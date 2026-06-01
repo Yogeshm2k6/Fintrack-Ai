@@ -1,0 +1,19 @@
+{
+  "appId": "com.example.reactexample",
+  "appName": "Fintrack ai",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": [
+      "*.googleapis.com",
+      "*.firebaseio.com",
+      "*.firebaseapp.com",
+      "*.google.com",
+      "*.gstatic.com"
+    ]
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
